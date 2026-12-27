@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.character-card {
+    width: 270px;
+    padding: 15px;
+    border-radius: 8px;
+    color: white;
+}
+
+.warrior {
+    background-color: #c65b55;
+}
+
+.mage {
+    background-color: #65b9d5;
+}
+
+.rogue {
+    background-color: #477747;
+}
+
+button, select {
+    width: 100%;
+    padding: 7px;
+    margin-bottom: 5px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.tabs {
+    display: flex;
+    flex-direction: column;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+    width: 250px;
+}
